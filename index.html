@@ -1,0 +1,212 @@
+\
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SKULL SHOOTER | Arcade Game</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-wrapper">
+
+        <!-- HEADER -->
+        <header class="topbar">
+
+            <div class="brand">
+                <span class="brand-icon">☠</span>
+
+                <div>
+                    <h1>SKULL<span>SHOOTER</span></h1>
+                    <p>ARCADE SURVIVAL SYSTEM</p>
+                </div>
+            </div>
+
+            <div class="status">
+                <span class="status-dot"></span>
+                SYSTEM ONLINE
+            </div>
+
+        </header>
+
+
+        <!-- MAIN GAME AREA -->
+        <main class="main-content">
+
+            <section class="game-heading">
+
+                <div>
+                    <p class="eyebrow">MISSION 01 / SURVIVAL MODE</p>
+
+                    <h2>Enter the <span>Dark Zone</span></h2>
+
+                    <p class="subtitle">
+                        Destroy the skull enemies. Survive the attack.
+                    </p>
+                </div>
+
+                <div class="level-tag">
+                    <span>LEVEL</span>
+                    <strong id="level">01</strong>
+                </div>
+
+            </section>
+
+
+            <!-- GAME STATISTICS -->
+            <section class="stats-panel">
+
+                <div class="stat-card">
+                    <span class="stat-label">SCORE</span>
+                    <strong id="score">0000</strong>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-label">HIGH SCORE</span>
+                    <strong id="highScore">0000</strong>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-label">ELIMINATED</span>
+                    <strong id="kills">00</strong>
+                </div>
+
+                <div class="stat-card health-card">
+                    <span class="stat-label">PLAYER HEALTH</span>
+
+                    <strong id="healthText">100%</strong>
+
+                    <div class="health-track">
+                        <div id="healthBar"></div>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- CANVAS GAME -->
+            <section class="game-container">
+
+                <div class="canvas-header">
+                    <span>COMBAT ARENA</span>
+                    <span class="live-indicator">
+                        <span></span> LIVE
+                    </span>
+                </div>
+
+                <div class="canvas-wrapper">
+
+                    <canvas id="gameCanvas" width="900" height="500">
+                        Your browser does not support HTML5 Canvas.
+                    </canvas>
+
+                    <!-- GAME START / PAUSE / GAME OVER SCREEN -->
+                    <div class="overlay" id="overlay">
+
+                        <div class="overlay-content">
+
+                            <div class="big-skull">☠</div>
+
+                            <p class="eyebrow" id="overlayLabel">
+                                ARCADE SURVIVAL
+                            </p>
+
+                            <h2 id="overlayTitle">
+                                SKULL SHOOTER
+                            </h2>
+
+                            <p id="overlayDescription">
+                                Get ready to enter the dark zone.
+                                Eliminate enemies and survive!
+                            </p>
+
+                            <button id="startBtn" class="primary-btn">
+                                START GAME →
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- GAME CONTROLS -->
+                <div class="game-controls">
+
+                    <div class="control-info">
+                        <span>◀ ▶</span>
+                        MOVE
+                        <span class="separator">|</span>
+                        <span>SPACE</span>
+                        SHOOT
+                        <span class="separator">|</span>
+                        <span>ESC</span>
+                        PAUSE
+                    </div>
+
+                    <div class="control-buttons">
+
+                        <button id="pauseBtn" class="secondary-btn">
+                            PAUSE
+                        </button>
+
+                        <button id="restartBtn" class="secondary-btn">
+                            RESTART ↻
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- BOTTOM INFORMATION -->
+            <section class="bottom-grid">
+
+                <div class="info-card">
+                    <div class="info-icon">🎯</div>
+
+                    <div>
+                        <h3>MISSION OBJECTIVE</h3>
+
+                        <p>
+                            Shoot the incoming skulls and collect
+                            maximum points.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">⚡</div>
+
+                    <div>
+                        <h3>SURVIVAL MODE</h3>
+
+                        <p>
+                            Enemies become faster as your score
+                            and level increase.
+                        </p>
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <footer>
+            SKULL SHOOTER © 2026 | BUILT WITH HTML, CSS & JAVASCRIPT
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
